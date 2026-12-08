@@ -143,62 +143,85 @@ fontFamily: { display: ['Aldrich', 'Play', 'sans-serif'], sans: ['Inter', 'Helve
 <section id="flotila" class="relative z-30 bg-brand text-white">
 <div class="min-h-[100svh] px-5 md:px-10 pt-24 md:pt-32 pb-20 md:pb-28 grid lg:grid-cols-[280px_1fr] gap-8 lg:gap-10 content-start">
 <h2 class="text-[24px] xl:text-[28px] leading-[1.05] lg:sticky lg:top-32 self-start">Fleet</h2>
+<div>
+<div class="hidden xl:grid xl:grid-cols-[40px_2fr_1fr_1fr_1.2fr_110px] gap-x-6 px-6 pb-4 text-[10px] tracking-[0.14em] opacity-80">
+<span></span><span>Vehicle</span><span>Load length</span><span>Payload</span><span>Tail lift</span><span class="text-right">Euro pallets</span>
+</div>
 <ul class="border-white/50">
 <li class="border-t border-white/50 last:border-b transition-colors duration-150 hover:bg-white hover:text-brand">
-<div class="px-4 md:px-6 py-6 md:py-9 grid grid-cols-[1fr_auto] md:grid-cols-[40px_220px_1fr_auto] items-center gap-x-4 md:gap-x-10 gap-y-5">
-<span class="hidden md:block text-[11px] tracking-[0.14em] opacity-70">01</span>
-<svg class="order-last md:order-none col-span-2 md:col-span-1 w-44 md:w-full h-auto" viewBox="0 0 200 56" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" vector-effect="non-scaling-stroke" aria-hidden="true"><path d="M4 44V28L14 16H32V44Z"/><rect x="36" y="6" width="158" height="38"/><circle cx="18" cy="48" r="4.5" fill="currentColor"/><circle cx="52" cy="48" r="4.5" fill="currentColor"/><circle cx="66" cy="48" r="4.5" fill="currentColor"/><circle cx="178" cy="48" r="4.5" fill="currentColor"/><circle cx="164" cy="48" r="4.5" fill="currentColor"/><circle cx="150" cy="48" r="4.5" fill="currentColor"/></svg>
-<div><h3 class="font-display text-[20px] md:text-[32px] leading-[1.05]">Tractor with trailer</h3>
-<p class="mt-2 md:mt-3 text-[11px] md:text-[12px] leading-[1.7] opacity-75"><span class="block">Length: 13.6 m</span><span class="block">Payload: 24 t</span><span class="block">Tail lift: 1.5 t</span></p></div>
-<div class="text-right"><span class="block font-display text-[34px] md:text-[64px] leading-none">34</span><span class="block mt-1 text-[10px] md:text-[11px] tracking-[0.14em] opacity-75">euro pallets</span></div>
+<div class="px-4 md:px-6 py-6 md:py-8 grid grid-cols-[1fr_auto] gap-x-4 gap-y-5 xl:items-center xl:gap-x-6 xl:grid-cols-[40px_2fr_1fr_1fr_1.2fr_110px]">
+<span class="hidden xl:block text-[11px] tracking-[0.14em] opacity-70">01</span>
+<h3 class="font-display text-[19px] md:text-[24px] leading-[1.1]">Truck with semi-trailer</h3>
+<div class="col-span-2 grid grid-cols-3 gap-4 text-[13px] md:text-[15px] font-medium xl:contents">
+<p><span class="block xl:hidden mb-1 text-[9px] tracking-[0.14em] opacity-70">Load length</span><span class="block">13.6 m</span></p>
+<p><span class="block xl:hidden mb-1 text-[9px] tracking-[0.14em] opacity-70">Payload</span><span class="block">24 t</span></p>
+<p><span class="block xl:hidden mb-1 text-[9px] tracking-[0.14em] opacity-70">Tail lift</span><span class="block">1.5 t</span></p>
+</div>
+<div class="col-start-2 row-start-1 xl:col-start-auto xl:row-start-auto text-right"><span class="block font-display text-[32px] md:text-[44px] leading-none">34</span><span class="block xl:hidden mt-1 text-[9px] tracking-[0.14em] opacity-70">Euro pallets</span></div>
 </div>
 </li>
 <li class="border-t border-white/50 last:border-b transition-colors duration-150 hover:bg-white hover:text-brand">
-<div class="px-4 md:px-6 py-6 md:py-9 grid grid-cols-[1fr_auto] md:grid-cols-[40px_220px_1fr_auto] items-center gap-x-4 md:gap-x-10 gap-y-5">
-<span class="hidden md:block text-[11px] tracking-[0.14em] opacity-70">02</span>
-<svg class="order-last md:order-none col-span-2 md:col-span-1 w-44 md:w-full h-auto" viewBox="0 0 200 56" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" vector-effect="non-scaling-stroke" aria-hidden="true"><path d="M4 44V28L14 16H32V44Z"/><rect x="36" y="6" width="128" height="38"/><circle cx="18" cy="48" r="4.5" fill="currentColor"/><circle cx="52" cy="48" r="4.5" fill="currentColor"/><circle cx="66" cy="48" r="4.5" fill="currentColor"/><circle cx="148" cy="48" r="4.5" fill="currentColor"/><circle cx="134" cy="48" r="4.5" fill="currentColor"/></svg>
-<div><h3 class="font-display text-[20px] md:text-[32px] leading-[1.05]">City tractor with trailer</h3>
-<p class="mt-2 md:mt-3 text-[11px] md:text-[12px] leading-[1.7] opacity-75"><span class="block">Length: 11 m</span><span class="block">Payload: 10 t</span><span class="block">Tail lift: 1.5 t</span></p></div>
-<div class="text-right"><span class="block font-display text-[34px] md:text-[64px] leading-none">27</span><span class="block mt-1 text-[10px] md:text-[11px] tracking-[0.14em] opacity-75">euro pallets</span></div>
+<div class="px-4 md:px-6 py-6 md:py-8 grid grid-cols-[1fr_auto] gap-x-4 gap-y-5 xl:items-center xl:gap-x-6 xl:grid-cols-[40px_2fr_1fr_1fr_1.2fr_110px]">
+<span class="hidden xl:block text-[11px] tracking-[0.14em] opacity-70">02</span>
+<h3 class="font-display text-[19px] md:text-[24px] leading-[1.1]">City truck with semi-trailer</h3>
+<div class="col-span-2 grid grid-cols-3 gap-4 text-[13px] md:text-[15px] font-medium xl:contents">
+<p><span class="block xl:hidden mb-1 text-[9px] tracking-[0.14em] opacity-70">Load length</span><span class="block">11 m</span></p>
+<p><span class="block xl:hidden mb-1 text-[9px] tracking-[0.14em] opacity-70">Payload</span><span class="block">10 t</span></p>
+<p><span class="block xl:hidden mb-1 text-[9px] tracking-[0.14em] opacity-70">Tail lift</span><span class="block">1.5 t</span></p>
+</div>
+<div class="col-start-2 row-start-1 xl:col-start-auto xl:row-start-auto text-right"><span class="block font-display text-[32px] md:text-[44px] leading-none">27</span><span class="block xl:hidden mt-1 text-[9px] tracking-[0.14em] opacity-70">Euro pallets</span></div>
 </div>
 </li>
 <li class="border-t border-white/50 last:border-b transition-colors duration-150 hover:bg-white hover:text-brand">
-<div class="px-4 md:px-6 py-6 md:py-9 grid grid-cols-[1fr_auto] md:grid-cols-[40px_220px_1fr_auto] items-center gap-x-4 md:gap-x-10 gap-y-5">
-<span class="hidden md:block text-[11px] tracking-[0.14em] opacity-70">03</span>
-<svg class="order-last md:order-none col-span-2 md:col-span-1 w-44 md:w-full h-auto" viewBox="0 0 200 56" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" vector-effect="non-scaling-stroke" aria-hidden="true"><path d="M4 44V28L14 16H32V44Z"/><rect x="36" y="10" width="72" height="34"/><circle cx="18" cy="48" r="4.5" fill="currentColor"/><circle cx="92" cy="48" r="4.5" fill="currentColor"/></svg>
-<div><h3 class="font-display text-[20px] md:text-[32px] leading-[1.05]">Rigid truck, insulated box</h3>
-<p class="mt-2 md:mt-3 text-[11px] md:text-[12px] leading-[1.7] opacity-75"><span class="block">Length: 6.2 m</span><span class="block">Payload: 3 t</span><span class="block">Tail lift: up to 1.5 t</span></p></div>
-<div class="text-right"><span class="block font-display text-[34px] md:text-[64px] leading-none">16</span><span class="block mt-1 text-[10px] md:text-[11px] tracking-[0.14em] opacity-75">euro pallets</span></div>
+<div class="px-4 md:px-6 py-6 md:py-8 grid grid-cols-[1fr_auto] gap-x-4 gap-y-5 xl:items-center xl:gap-x-6 xl:grid-cols-[40px_2fr_1fr_1fr_1.2fr_110px]">
+<span class="hidden xl:block text-[11px] tracking-[0.14em] opacity-70">03</span>
+<h3 class="font-display text-[19px] md:text-[24px] leading-[1.1]">Rigid truck, insulated</h3>
+<div class="col-span-2 grid grid-cols-3 gap-4 text-[13px] md:text-[15px] font-medium xl:contents">
+<p><span class="block xl:hidden mb-1 text-[9px] tracking-[0.14em] opacity-70">Load length</span><span class="block">6.2 m</span></p>
+<p><span class="block xl:hidden mb-1 text-[9px] tracking-[0.14em] opacity-70">Payload</span><span class="block">3 t</span></p>
+<p><span class="block xl:hidden mb-1 text-[9px] tracking-[0.14em] opacity-70">Tail lift</span><span class="block">up to 1.5 t</span></p>
+</div>
+<div class="col-start-2 row-start-1 xl:col-start-auto xl:row-start-auto text-right"><span class="block font-display text-[32px] md:text-[44px] leading-none">16</span><span class="block xl:hidden mt-1 text-[9px] tracking-[0.14em] opacity-70">Euro pallets</span></div>
 </div>
 </li>
 <li class="border-t border-white/50 last:border-b transition-colors duration-150 hover:bg-white hover:text-brand">
-<div class="px-4 md:px-6 py-6 md:py-9 grid grid-cols-[1fr_auto] md:grid-cols-[40px_220px_1fr_auto] items-center gap-x-4 md:gap-x-10 gap-y-5">
-<span class="hidden md:block text-[11px] tracking-[0.14em] opacity-70">04</span>
-<svg class="order-last md:order-none col-span-2 md:col-span-1 w-44 md:w-full h-auto" viewBox="0 0 200 56" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" vector-effect="non-scaling-stroke" aria-hidden="true"><path d="M4 44V28L14 16H32V44Z"/><rect x="36" y="10" width="84" height="34"/><circle cx="18" cy="48" r="4.5" fill="currentColor"/><circle cx="104" cy="48" r="4.5" fill="currentColor"/><path d="M48 10V44"/><path d="M60 10V44"/><path d="M72 10V44"/><path d="M84 10V44"/><path d="M96 10V44"/><path d="M108 10V44"/></svg>
-<div><h3 class="font-display text-[20px] md:text-[32px] leading-[1.05]">Rigid truck, curtainside</h3>
-<p class="mt-2 md:mt-3 text-[11px] md:text-[12px] leading-[1.7] opacity-75"><span class="block">Length: 7.2 m</span><span class="block">Payload: 6.5 t</span><span class="block">Tail lift: 1.5 t</span></p></div>
-<div class="text-right"><span class="block font-display text-[34px] md:text-[64px] leading-none">18</span><span class="block mt-1 text-[10px] md:text-[11px] tracking-[0.14em] opacity-75">euro pallets</span></div>
+<div class="px-4 md:px-6 py-6 md:py-8 grid grid-cols-[1fr_auto] gap-x-4 gap-y-5 xl:items-center xl:gap-x-6 xl:grid-cols-[40px_2fr_1fr_1fr_1.2fr_110px]">
+<span class="hidden xl:block text-[11px] tracking-[0.14em] opacity-70">04</span>
+<h3 class="font-display text-[19px] md:text-[24px] leading-[1.1]">Rigid truck, curtainside</h3>
+<div class="col-span-2 grid grid-cols-3 gap-4 text-[13px] md:text-[15px] font-medium xl:contents">
+<p><span class="block xl:hidden mb-1 text-[9px] tracking-[0.14em] opacity-70">Load length</span><span class="block">7.2 m</span></p>
+<p><span class="block xl:hidden mb-1 text-[9px] tracking-[0.14em] opacity-70">Payload</span><span class="block">6.5 t</span></p>
+<p><span class="block xl:hidden mb-1 text-[9px] tracking-[0.14em] opacity-70">Tail lift</span><span class="block">1.5 t</span></p>
+</div>
+<div class="col-start-2 row-start-1 xl:col-start-auto xl:row-start-auto text-right"><span class="block font-display text-[32px] md:text-[44px] leading-none">18</span><span class="block xl:hidden mt-1 text-[9px] tracking-[0.14em] opacity-70">Euro pallets</span></div>
 </div>
 </li>
 <li class="border-t border-white/50 last:border-b transition-colors duration-150 hover:bg-white hover:text-brand">
-<div class="px-4 md:px-6 py-6 md:py-9 grid grid-cols-[1fr_auto] md:grid-cols-[40px_220px_1fr_auto] items-center gap-x-4 md:gap-x-10 gap-y-5">
-<span class="hidden md:block text-[11px] tracking-[0.14em] opacity-70">05</span>
-<svg class="order-last md:order-none col-span-2 md:col-span-1 w-44 md:w-full h-auto" viewBox="0 0 200 56" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" vector-effect="non-scaling-stroke" aria-hidden="true"><path d="M4 44V34L14 22H30V16 H79 V44Z"/><circle cx="18" cy="48" r="4.5" fill="currentColor"/><circle cx="63" cy="48" r="4.5" fill="currentColor"/></svg>
-<div><h3 class="font-display text-[20px] md:text-[32px] leading-[1.05]">Van L4H2</h3>
-<p class="mt-2 md:mt-3 text-[11px] md:text-[12px] leading-[1.7] opacity-75"><span class="block">Load area: 4.2 m</span><span class="block">Payload: 1 200 kg</span></p></div>
-<div class="text-right"><span class="block font-display text-[34px] md:text-[64px] leading-none">5</span><span class="block mt-1 text-[10px] md:text-[11px] tracking-[0.14em] opacity-75">euro pallets</span></div>
+<div class="px-4 md:px-6 py-6 md:py-8 grid grid-cols-[1fr_auto] gap-x-4 gap-y-5 xl:items-center xl:gap-x-6 xl:grid-cols-[40px_2fr_1fr_1fr_1.2fr_110px]">
+<span class="hidden xl:block text-[11px] tracking-[0.14em] opacity-70">05</span>
+<h3 class="font-display text-[19px] md:text-[24px] leading-[1.1]">Van L4H2</h3>
+<div class="col-span-2 grid grid-cols-3 gap-4 text-[13px] md:text-[15px] font-medium xl:contents">
+<p><span class="block xl:hidden mb-1 text-[9px] tracking-[0.14em] opacity-70">Load length</span><span class="block">4.2 m</span></p>
+<p><span class="block xl:hidden mb-1 text-[9px] tracking-[0.14em] opacity-70">Payload</span><span class="block">1 200 kg</span></p>
+<p><span class="block xl:hidden mb-1 text-[9px] tracking-[0.14em] opacity-70">Tail lift</span><span class="block">—</span></p>
+</div>
+<div class="col-start-2 row-start-1 xl:col-start-auto xl:row-start-auto text-right"><span class="block font-display text-[32px] md:text-[44px] leading-none">5</span><span class="block xl:hidden mt-1 text-[9px] tracking-[0.14em] opacity-70">Euro pallets</span></div>
 </div>
 </li>
 <li class="border-t border-white/50 last:border-b transition-colors duration-150 hover:bg-white hover:text-brand">
-<div class="px-4 md:px-6 py-6 md:py-9 grid grid-cols-[1fr_auto] md:grid-cols-[40px_220px_1fr_auto] items-center gap-x-4 md:gap-x-10 gap-y-5">
-<span class="hidden md:block text-[11px] tracking-[0.14em] opacity-70">06</span>
-<svg class="order-last md:order-none col-span-2 md:col-span-1 w-44 md:w-full h-auto" viewBox="0 0 200 56" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" vector-effect="non-scaling-stroke" aria-hidden="true"><path d="M4 44V34L14 22H30V8 H93 V44Z"/><circle cx="18" cy="48" r="4.5" fill="currentColor"/><circle cx="77" cy="48" r="4.5" fill="currentColor"/></svg>
-<div><h3 class="font-display text-[20px] md:text-[32px] leading-[1.05]">Van L5H3</h3>
-<p class="mt-2 md:mt-3 text-[11px] md:text-[12px] leading-[1.7] opacity-75"><span class="block">Load area: 5.4 m</span><span class="block">Payload: 1 150 kg</span></p></div>
-<div class="text-right"><span class="block font-display text-[34px] md:text-[64px] leading-none">7–8</span><span class="block mt-1 text-[10px] md:text-[11px] tracking-[0.14em] opacity-75">euro pallets</span></div>
+<div class="px-4 md:px-6 py-6 md:py-8 grid grid-cols-[1fr_auto] gap-x-4 gap-y-5 xl:items-center xl:gap-x-6 xl:grid-cols-[40px_2fr_1fr_1fr_1.2fr_110px]">
+<span class="hidden xl:block text-[11px] tracking-[0.14em] opacity-70">06</span>
+<h3 class="font-display text-[19px] md:text-[24px] leading-[1.1]">Van L5H3</h3>
+<div class="col-span-2 grid grid-cols-3 gap-4 text-[13px] md:text-[15px] font-medium xl:contents">
+<p><span class="block xl:hidden mb-1 text-[9px] tracking-[0.14em] opacity-70">Load length</span><span class="block">5.4 m</span></p>
+<p><span class="block xl:hidden mb-1 text-[9px] tracking-[0.14em] opacity-70">Payload</span><span class="block">1 150 kg</span></p>
+<p><span class="block xl:hidden mb-1 text-[9px] tracking-[0.14em] opacity-70">Tail lift</span><span class="block">—</span></p>
+</div>
+<div class="col-start-2 row-start-1 xl:col-start-auto xl:row-start-auto text-right"><span class="block font-display text-[32px] md:text-[44px] leading-none">7–8</span><span class="block xl:hidden mt-1 text-[9px] tracking-[0.14em] opacity-70">Euro pallets</span></div>
 </div>
 </li>
 </ul>
+</div>
 </div>
 </section>
 </div>
