@@ -1,0 +1,29 @@
+{
+  "name": "SX LOGISTIKA",
+  "short_name": "SX LOGISTIKA",
+  "description": "SX Logistika — kamiónová doprava a špedícia od roku 1993. Cestná nákladná doprava, rozvoz tovaru, skladová logistika a GPS sledovanie.",
+  "lang": "sk",
+  "start_url": "/",
+  "scope": "/",
+  "display": "browser",
+  "theme_color": "#ffffff",
+  "background_color": "#ffffff",
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
